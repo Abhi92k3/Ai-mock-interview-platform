@@ -295,8 +295,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**Built with ❤️ by [Amritnayak](https://github.com/ProfAmrit)**
-
 ⭐ Star this repository if it helped you!
 
 ![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)
