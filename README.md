@@ -8,16 +8,16 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-[![GitHub stars](https://img.shields.io/github/stars/Adarshkumar24/ai-mock-interview-platform?style=social)](https://github.com/Adarshkumar24/ai-mock-interview-platform/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Adarshkumar24/ai-mock-interview-platform?style=social)](https://github.com/Adarshkumar24/ai-mock-interview-platform/network)
-[![GitHub issues](https://img.shields.io/github/issues/Adarshkumar24/ai-mock-interview-platform)](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues)
+[![GitHub stars](https://img.shields.io/github/stars/Abhi92k3/Ai-mock-interview-platform?style=social)](https://github.com/Abhi92k3/Ai-mock-interview-platform/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Abhi92k3/Ai-mock-interview-platform?style=social)](https://github.com/Abhi92k3/Ai-mock-interview-platform/network)
+[![GitHub issues](https://img.shields.io/github/issues/Abhi92k3/Ai-mock-interview-platform)](https://github.com/Abhi92k3/Ai-mock-interview-platform/issues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **An AI-powered mock interview platform that helps job seekers practice and improve their interview skills with real-time feedback and comprehensive analytics.**
 
 **🌐 Live Demo: https://ai-mock-interview-platform-snowy-one.vercel.app**
 
-[🚀 Live Demo](https://ai-mock-interview-platform-snowy-one.vercel.app) • [📖 Documentation](#documentation) • [🐛 Report Bug](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues) • [✨ Request Feature](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues)
+[🚀 Live Demo](https://ai-mock-interview-platform-snowy-one.vercel.app) • [📖 Documentation](#documentation) • [🐛 Report Bug](https://github.com/Abhi92k3/Ai-mock-interview-platform/issues) • [✨ Request Feature](https://github.com/Abhi92k3/Ai-mock-interview-platform/issues)
 
 </div>
 
@@ -26,19 +26,19 @@
 ## 📸 Screenshots
 
 ### 🏠 Homepage
-![Homepage](https://raw.githubusercontent.com/Adarshkumar24/ai-mock-interview-platform/main/screenshots/homepage.png)
+![Homepage](https://raw.githubusercontent.com/Abhi92k3/Ai-mock-interview-platform/main/screenshots/homepage.png)
 *Modern landing page with feature highlights and comprehensive service overview*
 
 ### 🎤 Interview Mode Selection
-![Interview Mode](https://raw.githubusercontent.com/Adarshkumar24/ai-mock-interview-platform/main/screenshots/interviewmode.png)
+![Interview Mode](https://raw.githubusercontent.com/Abhi92k3/Ai-mock-interview-platform/main/screenshots/interviewmode.png)
 *Choose between AI Voice Interview and Traditional Video Interview modes*
 
 ### 💬 Interactive Interview Interface
-![Interview Interface](https://raw.githubusercontent.com/Adarshkumar24/ai-mock-interview-platform/main/screenshots/interview.png)
+![Interview Interface](https://raw.githubusercontent.com/Abhi92k3/Ai-mock-interview-platform/main/screenshots/interview.png)
 *Real-time AI conversation with voice recognition and intelligent responses*
 
 ### 📈 Comprehensive Feedback & Analytics
-![Feedback](https://raw.githubusercontent.com/Adarshkumar24/ai-mock-interview-platform/main/screenshots/feedback.png)
+![Feedback](https://raw.githubusercontent.com/Abhi92k3/Ai-mock-interview-platform/main/screenshots/feedback.png)
 *Detailed performance analysis with ratings, suggestions, and improvement areas*
 
 ---
@@ -109,8 +109,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Adarshkumar24/ai-mock-interview-platform.git
-   cd ai-mock-interview-platform
+   git clone https://github.com/Abhi92k3/Ai-mock-interview-platform.git
+   cd Ai-mock-interview-platform
    ```
 
 2. **Install dependencies**
@@ -226,7 +226,7 @@ ai-mock-interview-platform/
 ## 🚀 Deployment
 
 ### **Vercel (Recommended)**
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Adarshkumar24/ai-mock-interview-platform)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Abhi92k3/Ai-mock-interview-platform)
 
 ```bash
 # Install Vercel CLI
@@ -249,7 +249,7 @@ See [📖 VERCEL_DEPLOYMENT.md](./VERCEL_DEPLOYMENT.md) for detailed deployment 
 
 We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
-[![Contributors](https://contrib.rocks/image?repo=Adarshkumar24/ai-mock-interview-platform)](https://github.com/Adarshkumar24/ai-mock-interview-platform/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=Adarshkumar24/ai-mock-interview-platform)](https://github.com/Abhi92k3/Ai-mock-interview-platform/graphs/contributors)
 
 ### **Development Setup**
 1. Fork the repository
@@ -262,10 +262,10 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 
 ## 📊 Project Stats
 
-![GitHub repo size](https://img.shields.io/github/repo-size/Adarshkumar24/ai-mock-interview-platform)
-![GitHub code size](https://img.shields.io/github/languages/code-size/Adarshkumar24/ai-mock-interview-platform)
-![GitHub language count](https://img.shields.io/github/languages/count/Adarshkumar24/ai-mock-interview-platform)
-![GitHub top language](https://img.shields.io/github/languages/top/Adarshkumar24/ai-mock-interview-platform)
+![GitHub repo size](https://img.shields.io/github/repo-size/Abhi92k3/Ai-mock-interview-platform)
+![GitHub code size](https://img.shields.io/github/languages/code-size/Abhi92k3/Ai-mock-interview-platform)
+![GitHub language count](https://img.shields.io/github/languages/count/Abhi92k3/Ai-mock-interview-platform)
+![GitHub top language](https://img.shields.io/github/languages/top/Abhi92k3/Ai-mock-interview-platform)
 
 ---
 
@@ -287,9 +287,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📖 **Documentation**: [Wiki](https://github.com/Adarshkumar24/ai-mock-interview-platform/wiki)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/Adarshkumar24/ai-mock-interview-platform/discussions)
+- 📖 **Documentation**: [Wiki](https://github.com/Abhi92k3/Ai-mock-interview-platform/wiki)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/Abhi92k3/Ai-mock-interview-platform/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/Abhi92k3/Ai-mock-interview-platform/discussions)
 
 ---
 
@@ -298,7 +298,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ⭐ Star this repository if it helped you!
 
 ![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Adarshkumar24.ai-mock-interview-platform)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Abhi92k3.Ai-mock-interview-platform)
 
 <!-- Repository updated: 2025-08-21 -->
 
